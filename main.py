@@ -6,7 +6,7 @@ Writes one brutally honest popup line to /output/entry.txt
 """
 import os
 
-LINE = "Restart required to install updates. Your 40 unsaved tabs and the 2,000-word email you were one sentence from sending will close without saving. The update changes nothing visible."
+LINE = "Restart required to install updates. The presentation you finished at 2 a.m. — the one with the chart your boss asked for twice — will close unsaved. The update changes the shade of a button."
 
 
 def _out_dir():
