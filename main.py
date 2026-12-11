@@ -24,6 +24,7 @@ def main():
     assert 1 <= len(LINE) <= 199, len(LINE)
     out_dir = _out_dir()
     os.makedirs(out_dir, exist_ok=True)
+    # No trailing newline: the gate counts every character (1-199).
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(LINE)
     print(LINE)
